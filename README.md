@@ -15,3 +15,8 @@ Golden Oat & Egg Scramble on Toast — a savoury oat-egg scramble: toasty oats a
 ## How it works
 
 Run `main.ts` (Node 22+) and it writes the recipe text to `/output/entry.txt` — no trailing newline, 673 characters, inside the 1–1000 character gate.
+
+## Verification
+
+- Entry: 673 characters / 673 bytes, sha256 `77fee224908af1beadf5a2caae0c11fea4a27355c7ca71dd110e5a8b59a219e2`, no trailing newline, inside the 1–1000 character gate.
+- Verify: run `node main.ts`, then `sha256sum /output/entry.txt`.
